@@ -1,0 +1,21 @@
+# 策略：由 Surge UI 中 Rule Set 所选策略统一生效
+# ==================================================
+
+
+# ================= ai =================
+# OpenAI
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,chatgpt.com
+
+# Anthropic (Claude)
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
+
+# Google Gemini
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+
+# OpenRouter
+DOMAIN-SUFFIX,openrouter.ai
