@@ -4,17 +4,17 @@
 
 # ================= ai =================
 # OpenAI
-- DOMAIN-SUFFIX,openai.com
-- DOMAIN-SUFFIX,oaistatic.com
-- DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,openai.com
+DOMAIN-SUFFIX,oaistatic.com
+DOMAIN-SUFFIX,oaiusercontent.com
 
 # Anthropic (Claude)
-- DOMAIN-SUFFIX,anthropic.com
-- DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.ai
 
 # Google Gemini
-- DOMAIN-SUFFIX,googleapis.com
-- DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,googleapis.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
 
 # OpenRouter
-- DOMAIN-SUFFIX,openrouter.ai
+DOMAIN-SUFFIX,openrouter.ai
